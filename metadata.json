@@ -1,0 +1,6 @@
+{
+  "name": "Office Guidelines & Tasks",
+  "description": "অফিসের ৩০টি গুরুত্বপূর্ণ নীতিবাক্য শোনার এবং গুগল টাস্কের (Google Tasks) সাথে সিনক্রোনাইজ করার জন্য একটি অ্যাপ্লিকেশন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
